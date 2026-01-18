@@ -1,0 +1,3 @@
+{
+    "template": "🔔 OTP RECEIVED\n\n📞 Number: {number}\n🔑 OTP: {otp}\n🏷 {service}\n🌍 Country: {country}\n🕒 Time: {time}\n\n💬 Full Message:\n{fullmsg}\n━━━━━━━━━━━━━━\nᴅᴇᴠᴇʟᴏᴘᴇᴅ ʙʏ: 𝕀𝕟𝕒𝕪𝕒𝕥 𝕌𝕝𝕝𝕒𝕙"
+}
